@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d16">
+  <title>Premium Poker</title>
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){
+      if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+      t=b.createElement(e);t.async=!0;t.src=v;
+      s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)
+    }(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init','3130495510623449');
+    fbq('track','PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=3130495510623449&ev=PageView&noscript=1" alt="">
+  </noscript>
+  <!-- End Meta Pixel -->
+
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px 20px;
+      background:
+        radial-gradient(ellipse at 50% 38%,rgba(42,72,120,.34),transparent 58%),
+        linear-gradient(145deg,#080b12,#101a2b 58%,#080b12);
+      font-family:Arial,Helvetica,sans-serif;
+    }
+    .stack{
+      width:min(100%,340px);
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:38px;
+    }
+    .card{
+      position:relative;
+      width:min(100%,310px);
+      aspect-ratio:310/430;
+      border-radius:18px;
+      background:linear-gradient(145deg,#fffdf7,#e9e3d7);
+      color:#101827;
+      box-shadow:0 35px 90px rgba(0,0,0,.48),0 0 0 1px rgba(255,255,255,.35);
+      transform:rotate(4deg);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .card:before{
+      content:"";
+      position:absolute;
+      inset:12px;
+      border:1px solid rgba(18,31,51,.12);
+      border-radius:11px;
+    }
+    .corner{
+      position:absolute;
+      left:25px;
+      top:22px;
+      font-family:Georgia,"Times New Roman",serif;
+      font-size:35px;
+      line-height:.9;
+      font-weight:bold;
+    }
+    .corner small{
+      display:block;
+      font-size:22px;
+      text-align:center;
+      margin-top:4px;
+    }
+    .corner.bottom{
+      left:auto;
+      top:auto;
+      right:25px;
+      bottom:22px;
+      transform:rotate(180deg);
+    }
+    .suit{
+      font-family:Georgia,"Times New Roman",serif;
+      font-size:190px;
+      line-height:1;
+      color:#132541;
+      text-shadow:0 2px 0 rgba(0,0,0,.08);
+    }
+    .cta{
+      width:100%;
+      min-height:62px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:16px;
+      padding:18px 28px;
+      background:linear-gradient(110deg,#b9975b,#f0dba8,#c5a66b);
+      color:#121722;
+      text-decoration:none;
+      text-transform:uppercase;
+      font-size:14px;
+      font-weight:800;
+      letter-spacing:3px;
+      border:1px solid rgba(255,241,202,.7);
+      box-shadow:0 12px 38px rgba(190,153,88,.2);
+      transition:transform .25s ease,filter .25s ease,box-shadow .25s ease;
+    }
+    .cta:hover{
+      transform:translateY(-3px);
+      filter:brightness(1.08);
+      box-shadow:0 16px 45px rgba(190,153,88,.3);
+    }
+    .arrow{font-size:21px;font-weight:400}
+    @media(max-width:380px){
+      .stack{width:min(100%,290px);gap:30px}
+      .suit{font-size:165px}
+      .card{width:min(100%,275px)}
+    }
+  </style>
+</head>
+<body>
+  <main class="stack">
+    <div class="card" aria-hidden="true">
+      <div class="corner">A<small>♠</small></div>
+      <div class="suit">♠</div>
+      <div class="corner bottom">A<small>♠</small></div>
+    </div>
+
+    <a class="cta"
+       href="https://t.me/+m-IwYm3Z2Tk2Nzc6"
+       target="_blank"
+       rel="noopener noreferrer"
+       onclick="if(typeof fbq==='function'){fbq('track','Lead');}">
+      Telegram <span class="arrow">→</span>
+    </a>
+  </main>
+</body>
+</html>
